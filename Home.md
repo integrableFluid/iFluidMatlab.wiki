@@ -30,7 +30,9 @@ Next we must implement the energy, momentum and two-body scattering phase of our
 
 <img src="https://latex.codecogs.com/svg.latex?\epsilon_j&space;=&space;\lambda^2&space;&plus;&space;j&space;B" title="\epsilon_j = \lambda^2 + j B" />
 
+
 <img src="https://latex.codecogs.com/svg.latex?p_j&space;=&space;4&space;\lambda" title="p_j = 4 \lambda" />
+
 
 <img src="https://latex.codecogs.com/svg.latex?\Theta_{i&space;j}&space;=&space;\left(&space;i&space;-&space;j&space;\right&space;)&space;\arctan&space;\left(&space;\frac{\lambda}{A}&space;\right&space;)" title="\Theta_{i j} = \left( i - j \right ) \arctan \left( \frac{\lambda}{A} \right )" />
 
